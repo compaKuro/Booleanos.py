@@ -2,8 +2,6 @@
 
 Addon para Blender que aplica **Unión**, **Diferencia** e **Intersección** entre 2 o más objetos con un botón, sin ir a los modificadores.
 
-![Portada de Booleanos](1_portada.png)
-
 ## Características
 
 - Unión, diferencia e intersección desde un solo panel.
@@ -25,7 +23,7 @@ Addon para Blender que aplica **Unión**, **Diferencia** e **Intersección** ent
 
 ## Uso
 
-![Cómo funciona](2_como_funciona.png)
+[Cómo funciona]
 
 ### Con objeto principal
 
@@ -51,7 +49,7 @@ Deja vacío **Objeto principal**, haz clic en la base y con **Shift + clic** sel
 
 ## Opacidad
 
-![Opacidad ajustable](4_opacidad.png)
+[Opacidad ajustable]
 
 ## Consejos
 
@@ -64,19 +62,13 @@ Deja vacío **Objeto principal**, haz clic en la base y con **Shift + clic** sel
 ## Compatibilidad
 
 Versión **1.2.1**. La lógica se probó sin interfaz gráfica en Blender **4.2** y **5.2**.
-
-> Las imágenes son renders ilustrativos, no capturas de la interfaz.
-
 ## Autoría
 
 Desarrollado con asistencia de IA por **profepintor**.
 País: México. Fecha de realización: 28/12/2026.
 
 ## Apoya el proyecto
-
 - [Donar por paypal.com](https://www.paypal.com/paypalme/compakuro)
 - [Donar por buymeacoffee.com](https://buymeacoffee.com/profepintor)
-
 ## Licencia
-
 [GPL 3.0 o posterior](https://www.gnu.org/licenses/gpl-3.0.html). Copyright (C) 2026 profepintor.
