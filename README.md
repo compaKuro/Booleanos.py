@@ -41,7 +41,7 @@ Deja vacío **Objeto principal**, haz clic en la base y con **Shift + clic** sel
 
 ## Operaciones
 
-![Las tres operaciones](3_operaciones.png)
+![Las tres operaciones]
 
 | Acción | Resultado |
 |---|---|
